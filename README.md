@@ -13,13 +13,13 @@ This repository includes an automated GitHub Actions deployment workflow (`.gith
    git add .
    git commit -m "feat: launch personal portfolio"
    git branch -M main
-   git remote add origin https://github.com/akshaatsingh/<your-repo-name>.git
+   git remote set-url origin https://github.com/akshaatsingh/Portfolio.git
    git push -u origin main
    ```
 2. **Enable GitHub Pages:**
-   Open your repository on GitHub → **Settings** → **Pages** → under **Build and deployment**, set **Source** to **GitHub Actions**.
+   Open `https://github.com/akshaatsingh/Portfolio/settings/pages` → under **Build and deployment**, set **Source** to **GitHub Actions**.
 3. **View your live site:**
-   Wait ~60 seconds for the `Deploy Portfolio to GitHub Pages` workflow to finish, then open the published URL shown in **Actions** or **Settings → Pages**.
+   Wait ~60 seconds for the `Deploy Portfolio to GitHub Pages` workflow to finish, then open **`https://akshaatsingh.github.io/Portfolio/`**.
 
 *(Alternatively, import the repo into Vercel or Netlify — zero extra configuration required.)*
 
