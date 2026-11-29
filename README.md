@@ -1,6 +1,6 @@
 # Akshat Singh — Portfolio
 
-Apple Pro-inspired, 3D-accelerated personal portfolio built with React, TypeScript, Tailwind CSS v4, React Three Fiber, GSAP ScrollTrigger, and Lenis.
+3D-accelerated personal portfolio built with React, TypeScript, Tailwind CSS v4, React Three Fiber, GSAP ScrollTrigger, and Lenis.
 
 ## One-Click Live Hosting (GitHub Pages)
 
